@@ -1,16 +1,17 @@
-## Hi there 👋
+# Oluwabusayo Adebola
 
-<!--
-**bussyG-To/bussyG-To** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineering · Python · Applied Machine Learning**
 
-Here are some ideas to get you started:
+I’m training in AI engineering and using Python to turn what I learn into working code. I’m interested in building tools that solve practical problems for businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m learning
+
+- **Python** for writing scripts and working with data.
+- **scikit-learn** for exploring regression and classification.
+- **Git and GitHub** for tracking changes and documenting projects.
+
+## Featured work
+
+[**AI Engineering Coursework**](https://github.com/bussyG-To/bussyG-) · Python scripts and exercises from my AI engineering training.
+
+**Open to junior AI engineering roles and freelance projects.**
