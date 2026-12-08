@@ -25,6 +25,9 @@ I write Python scripts, work with regression and classification concepts in scik
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-127C83?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-173658?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-17202B?style=for-the-badge&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/%E2%98%81%20AWS-173658?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-127C83?style=for-the-badge&logo=openjdk&logoColor=white)
+![Microsoft Word](https://img.shields.io/badge/%F0%9F%93%84%20Microsoft%20Word-173658?style=for-the-badge)
 
 ## Collaboration
 
