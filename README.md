@@ -15,9 +15,9 @@ I write Python scripts, work with regression and classification concepts in scik
 
 | Skill | How I use it |
 | --- | --- |
-| **Python** | Write scripts using functions, loops, and core data structures. |
-| **Machine learning** | Work with linear regression for numeric prediction and logistic regression for classification. |
-| **Git and GitHub** | Track changes with commits and branches, and document code in repository READMEs. |
+| 🐍 **Python scripting** <br> ![Python](https://img.shields.io/badge/Python-173658?style=flat-square&logo=python&logoColor=white) | Write scripts using functions, loops, and core data structures. |
+| 📊 **Machine learning** <br> ![Regression](https://img.shields.io/badge/Regression-127C83?style=flat-square&logo=scikitlearn&logoColor=white) ![Classification](https://img.shields.io/badge/Classification-127C83?style=flat-square&logo=scikitlearn&logoColor=white) | Work with linear regression for numeric prediction and logistic regression for classification. |
+| 🔀 **Version control** <br> ![Git](https://img.shields.io/badge/Git-173658?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-17202B?style=flat-square&logo=github&logoColor=white) | Track changes with commits and branches, and document code in repository READMEs. |
 
 ## Tech Stack
 
