@@ -4,21 +4,20 @@
 <p align="center"><strong>AI Engineering · Python · Applied Machine Learning</strong></p>
 
 <p align="center">
-  <a href="#featured-work"><strong>Featured Work</strong></a> &nbsp;·&nbsp;
+  <a href="#applied-skills"><strong>Applied Skills</strong></a> &nbsp;·&nbsp;
   <a href="#tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
-  <a href="#currently-learning"><strong>Currently Learning</strong></a> &nbsp;·&nbsp;
-  <a href="#availability"><strong>Availability</strong></a>
+  <a href="#collaboration"><strong>Collaboration</strong></a>
 </p>
 
-I’m training in AI engineering and using Python to turn what I learn into working code. I’m interested in building tools that solve practical problems for businesses.
+I write Python scripts, work with regression and classification concepts in scikit-learn, and use Git and GitHub to manage and document code. I’m interested in using these skills to solve practical business problems.
 
-## Featured Work
+## Applied Skills
 
-### AI Engineering Coursework
-
-Python scripts and exercises from my AI engineering training.
-
-[![Browse coursework](https://img.shields.io/badge/Browse%20coursework-127C83?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bussyG-To/bussyG-)
+| Skill | How I use it |
+| --- | --- |
+| **Python** | Write scripts using functions, loops, and core data structures. |
+| **Machine learning** | Work with linear regression for numeric prediction and logistic regression for classification. |
+| **Git and GitHub** | Track changes with commits and branches, and document code in repository READMEs. |
 
 ## Tech Stack
 
@@ -27,24 +26,8 @@ Python scripts and exercises from my AI engineering training.
 ![Git](https://img.shields.io/badge/Git-173658?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-17202B?style=for-the-badge&logo=github&logoColor=white)
 
-## Currently Learning
+## Collaboration
 
-<details open>
-<summary><strong>Machine learning fundamentals</strong></summary>
+**Open to junior AI engineering roles, freelance work, and open-source collaboration.** I’m especially interested in Python automation, small machine learning prototypes, and tools that help teams work with data.
 
-I’m studying linear regression for predicting numeric values and logistic regression for classification, using scikit-learn to explore both.
-
-</details>
-
-<details>
-<summary><strong>Python and version control</strong></summary>
-
-I’m practicing writing Python scripts, tracking changes with Git, and documenting work in GitHub repositories.
-
-</details>
-
-## Availability
-
-**Open to junior AI engineering roles and freelance projects.**
-
-[Browse my repositories](https://github.com/bussyG-To?tab=repositories)
+[View my GitHub repositories](https://github.com/bussyG-To?tab=repositories)
