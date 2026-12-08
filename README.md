@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=120&amp;section=header&amp;color=0:0B1220,55:172B46,100:2C526F" width="100%" alt="Decorative dark navy gradient banner" />
 
-# Oluwabusayo Adebola
+# Oluwabusayo Gbenga Adebola
 
 **AI Engineering · Python · Applied Machine Learning**
 
