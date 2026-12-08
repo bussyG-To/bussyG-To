@@ -1,21 +1,50 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=120&amp;section=header&amp;color=0:0B1220,55:172B46,100:2C526F" width="100%" alt="Decorative dark navy gradient banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=160&amp;section=header&amp;color=0:0B1220,55:173658,100:287C8E" width="100%" alt="Navy and teal wave banner" />
 
-![Python](https://img.shields.io/badge/Python-172B46?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-172B46?style=flat-square&logo=scikitlearn&logoColor=white) ![Git](https://img.shields.io/badge/Git-172B46?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-172B46?style=flat-square&logo=github&logoColor=white)
+<h1 align="center">Oluwabusayo Gbenga Adebola</h1>
+<p align="center"><strong>AI Engineering · Python · Applied Machine Learning</strong></p>
 
-# Oluwabusayo Gbenga Adebola
-
-**AI Engineering · Python · Applied Machine Learning**
+<p align="center">
+  <a href="#featured-work"><strong>Featured Work</strong></a> &nbsp;·&nbsp;
+  <a href="#tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
+  <a href="#currently-learning"><strong>Currently Learning</strong></a> &nbsp;·&nbsp;
+  <a href="#availability"><strong>Availability</strong></a>
+</p>
 
 I’m training in AI engineering and using Python to turn what I learn into working code. I’m interested in building tools that solve practical problems for businesses.
 
-## What I’m learning
+## Featured Work
 
-- **Python** for writing scripts and working with data.
-- **scikit-learn** for exploring regression and classification.
-- **Git and GitHub** for tracking changes and documenting projects.
+### AI Engineering Coursework
 
-## Featured work
+Python scripts and exercises from my AI engineering training.
 
-[**AI Engineering Coursework**](https://github.com/bussyG-To/bussyG-) · Python scripts and exercises from my AI engineering training.
+[![Browse coursework](https://img.shields.io/badge/Browse%20coursework-127C83?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bussyG-To/bussyG-)
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-173658?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-127C83?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-173658?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-17202B?style=for-the-badge&logo=github&logoColor=white)
+
+## Currently Learning
+
+<details open>
+<summary><strong>Machine learning fundamentals</strong></summary>
+
+I’m studying linear regression for predicting numeric values and logistic regression for classification, using scikit-learn to explore both.
+
+</details>
+
+<details>
+<summary><strong>Python and version control</strong></summary>
+
+I’m practicing writing Python scripts, tracking changes with Git, and documenting work in GitHub repositories.
+
+</details>
+
+## Availability
 
 **Open to junior AI engineering roles and freelance projects.**
+
+[Browse my repositories](https://github.com/bussyG-To?tab=repositories)
